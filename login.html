@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: blanchedalmond;
+        }
+
+        .form-header {
+            margin-bottom: 2rem;
+        }
+
+        .form-header h2 {
+            font-family:Arial, Helvetica, sans-serif;
+            font-size: 26px;
+            font-weight: 400;
+            color: black;
+            letter-spacing: -0.4px;
+            margin-bottom: 0.35rem;
+        }
+
+        .form-field {
+            margin-bottom: 1.1rem;
+        }
+
+        .form-field label {
+            display: block;
+            font-size: 11px;
+            font-weight: 500;
+            color:grey;
+            margin-bottom: 6px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .form-field input { 
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family:Arial, Helvetica, sans-serif;
+            color:black;
+            background: #fff;
+            outline: none;
+            transition: border-color 0.15s, box-shadow 0.15s;
+            box-sizing: border-box;
+        }
+
+        .btn-login {
+            width: 100%;
+            padding: 11px;
+            background: #0F6E56;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px; 
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            letter-spacing: 0.2px;
+            transition: background 0.15s, transform 0.1s;
+            margin-bottom: 1.25rem;
+        }
+
+        .btn-login:hover { background: #085041; }
+        .btn-login:active {transform: scale(0.99); }
+
+        .form-container {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            width: 320px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+       <div class="form-header">
+            <h2>Login</h2>
+        </div>
+            
+        <div class="form-field">
+            <label for="userid">User ID: </label>
+            <input type="userid" id="userid" placeholder="00000000"/>
+        </div>
+
+        <div class="form-field">
+            <label for="password">Password: </label>
+            <input type="password" id="password" placeholder="••••••••"/>
+        </div>
+
+        <button class="btn-login" onclick="handleLogin()">Login</button>
+
+    </div>
+ 
+    <script>
+        function handleLogin() {
+            const userid = document.getElementById('userid').value;
+            const password = document.getElementById('password').value;
+            if (!userid || !password ) {
+                alert('Please enter your email and password');
+                return;
+            }
+        }
+    </script>
+
+</body>
+
+</html>
